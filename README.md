@@ -207,18 +207,15 @@ console.log("Hello, world! ♡");
 ---
 
 
+
+
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2500&pause=1000&color=FF4F9A&center=true&vCenter=true&width=600&lines=Blooming+through+every+line+of+code...;Florescendo+a+cada+linha+de+c%C3%B3digo...;Keep+dreaming%2C+keep+creating!;Continue+sonhando%2C+continue+criando!" />
+
+<br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=180&section=footer&text=Thanks%20for%20visiting!%20%E2%99%A1&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
 
-### 🎀 Obrigada por visitar meu perfil! 🎀
-
-🌷 Feito com carinho e muitos commits! ☕💻✨
-
-💗 Keep coding, keep dreaming! 💗
-
-୨୧ ───────── ⋆｡°✩°｡⋆ ───────── ୨୧
-
-**♡ Alanna Alves | Pink Coding World ♡**
-
 </div>
+
