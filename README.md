@@ -1,18 +1,25 @@
 
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=230&section=header&text=ALANNA%20ALVES&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=୨୧%20Pink%20Princess%20Developer%20୨୧&descSize=19&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=250&section=header&text=ALANNA%20ALVES&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=୨୧%20Pink%20Princess%20Developer%20୨୧&descSize=20&descAlignY=65&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=2500&pause=900&color=FF4F9A&center=true&vCenter=true&width=550&lines=Oii%2C+eu+sou+a+Alanna!+%F0%9F%8E%80;Programadora+em+constru%C3%A7%C3%A3o+%E2%99%A1;Coding+with+love+and+glitter!+%E2%9C%A8;Dreaming%2C+learning+and+creating!+%F0%9F%8C%B7"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=2000&pause=700&color=FF4F9A&center=true&vCenter=true&width=600&lines=Oii%2C+eu+sou+a+Alanna!+%F0%9F%8E%80;Programadora+em+constru%C3%A7%C3%A3o+%E2%99%A1;Coding+with+love+and+glitter!+%E2%9C%A8;Dreaming%2C+learning+and+creating!+%F0%9F%A6%8B;Welcome+to+my+pink+world!+%F0%9F%8C%B8"/>
 
 <br>
 
 <img src="https://img.shields.io/badge/୨୧-ALANNA%20ALVES-FF4F9A?style=for-the-badge&labelColor=FFC1D9"/>
-<img src="https://img.shields.io/badge/STATUS-CODING...-E879A9?style=for-the-badge&labelColor=FFF0F6"/>
-<img src="https://img.shields.io/badge/MADE_WITH-LOVE-FF69B4?style=for-the-badge&labelColor=FFC1D9"/>
+<img src="https://img.shields.io/badge/CODING-WITH%20LOVE-FF69B4?style=for-the-badge&labelColor=FFF0F6"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-E879A9?style=for-the-badge&labelColor=FFE4EF"/>
 
-🌷 💗 🎀 ✨ 🦋 ✨ 🎀 💗 🌷
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=AlannaAlves&label=VISITINHAS%20NO%20MEU%20CANTINHO&color=FF69B4&style=for-the-badge"/>
+
+<br><br>
+
+🌷 🎀 💗 ✨ 🦋 ✨ 💗 🎀 🌷
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWZ2dGZ5d2F4NnN6c2J5d2F4NnN6c2J5d2F4NnN6c2J5d2F4NnN6/ICOgUNjpvO0PC/giphy.gif" width="120"/>
 
 </div>
 
@@ -20,9 +27,11 @@
 
 <div align="center">
 
-# 🎀 ୨୧ SOBRE MIM ୨୧
+# 🎀 ୨୧ ABOUT ME ୨୧
 
 ### Oii! Seja muito bem-vindo(a) ao meu cantinho! ♡
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=900&color=E879A9&center=true&vCenter=true&width=450&lines=Uma+garota+apaixonada+por+tecnologia;Transformando+ideias+em+projetos;Aprendendo+um+commit+de+cada+vez!"/>
 
 </div>
 
@@ -36,13 +45,19 @@
 
 Sou uma pessoa curiosa, gosto de aprender coisas novas e estou começando minha jornada na programação. Aos poucos, vou descobrindo novas tecnologias e melhorando minhas habilidades.
 
-Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evolução como desenvolvedora. ♡
+Meu GitHub é meu cantinho para guardar meus projetos, experiências e minha evolução como desenvolvedora. ♡
+
+<div align="center">
+
+🎀 ─────── ⋆｡°✩°｡⋆ ─────── 🎀
+
+</div>
 
 ---
 
 <div align="center">
 
-# 💻 ୨୧ TECNOLOGIAS ୨୧
+# 💗 ୨୧ MY TECH STACK ୨୧
 
 ### As tecnologias que fazem parte da minha jornada! ✨
 
@@ -56,9 +71,9 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 <img src="https://img.shields.io/badge/C++-DDA0DD?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-E879A9?style=for-the-badge&logo=css3&logoColor=white"/>
 
-<br>
+<br><br>
 
-🌷 *Sempre aprendendo e evoluindo!*
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=2200&pause=800&color=FF69B4&center=true&vCenter=true&width=420&lines=Learning+every+single+day!+%F0%9F%8C%B7;Little+steps%2C+big+dreams!+%F0%9F%92%97"/>
 
 </div>
 
@@ -66,7 +81,7 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 <div align="center">
 
-# 🌸 ୨୧ MEUS PROJETOS ୨୧
+# 🌸 ୨୧ MY PROJECTS ୨୧
 
 ### Pequenas ideias, grandes aprendizados! 💗
 
@@ -122,7 +137,7 @@ Projeto desenvolvido com CSS.
 
 Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
-<img src="https://img.shields.io/badge/Projeto-Em%20desenvolvimento-FF85B3?style=flat-square"/>
+<img src="https://img.shields.io/badge/My%20Project-FF85B3?style=flat-square"/>
 
 </td>
 </tr>
@@ -130,7 +145,7 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 <div align="center">
 
-🎀 *Cada projeto é um pequeno passo na minha jornada como programadora.*
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=900&color=E879A9&center=true&vCenter=true&width=500&lines=Cada+projeto+tem+uma+hist%C3%B3ria!+%F0%9F%8C%B7;Cada+erro+ensina+algo+novo!+%E2%9C%A8;Cada+commit+%C3%A9+uma+conquista!+%F0%9F%92%97"/>
 
 </div>
 
@@ -146,13 +161,23 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlannaAlves&layout=compact&theme=default&hide_border=true&title_color=FF4F9A&text_color=9D6682&bg_color=FFF0F6"/>
 
+<br><br>
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=AlannaAlves&theme=default&hide_border=true&ring=FF69B4&fire=FF4F9A&currStreakLabel=E879A9&background=FFF0F6&sideLabels=E879A9&dates=9D6682"/>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=450&lines=Keep+going%2C+you+are+doing+great!+%E2%99%A1;Your+journey+is+just+beginning!+%F0%9F%8C%B8"/>
+
 </div>
 
 ---
 
 <div align="center">
 
-# 💌 ୨୧ UM POUQUINHO MAIS... ୨୧
+# 💌 ୨୧ A LITTLE ABOUT ME ୨୧
+
+### Um pouquinho da minha personalidade em código! 🎀
 
 </div>
 
@@ -160,14 +185,20 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 const alanna = {
     nome: "Alanna",
     username: "AlannaAlves",
+
     apaixonadaPor: [
         "tecnologia",
         "programação",
         "criar coisas"
     ],
+
     aprendendo: "todos os dias 🌱",
+
     objetivo: "me tornar cada vez melhor 💗",
-    status: "coding... ☕✨"
+
+    status: "coding... ☕✨",
+
+    mood: "pink princess 🎀"
 };
 
 console.log("Hello, world! ♡");
@@ -175,15 +206,16 @@ console.log("Hello, world! ♡");
 
 ---
 
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=140&section=footer&text=Thanks%20for%20visiting!%20%E2%99%A1&fontSize=27&fontColor=FFFFFF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=180&section=footer&text=Thanks%20for%20visiting!%20%E2%99%A1&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
 
 ### 🎀 Obrigada por visitar meu perfil! 🎀
 
-🌸 Feito com carinho, sonhos e muitos commits!
+🌷 Feito com carinho e muitos commits! ☕💻✨
 
-💗 Keep coding, keep dreaming! ✨
+💗 Keep coding, keep dreaming! 💗
 
 ୨୧ ───────── ⋆｡°✩°｡⋆ ───────── ୨୧
 
