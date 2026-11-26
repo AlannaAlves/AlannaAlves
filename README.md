@@ -47,18 +47,13 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="180"/>
 
-✨ ୨୧ Coding with love and glitter ୨୧ ✨
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2200&pause=800&color=FF69B4&center=true&vCenter=true&width=450&lines=Coding+with+love+and+glitter!;Programando+com+amor+e+brilhos!"/>
 
 <br>
 
-🎀 💗 🌷 🦋 🌷 💗 🎀
-<div align="center">
-
-<img src="https://media.giphy.com/media/3o7aD2d7hy9ktXNDP2/giphy.gif" width="100"/>
-
-🦋 ୨୧ 𝒟𝓇𝑒𝒶𝓂𝒾𝓃𝑔 𝒾𝓃 𝓅𝒾𝓃𝓀 ୨୧ 🦋
-
-</div>
+🌷 🎀 🦋 💗 🦋 🎀 🌷
 
 </div>
 
@@ -87,15 +82,18 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 </div>
 
 ---
+
 <div align="center">
 
 🌸 ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚ 🌸
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=450&lines=Let+your+dreams+bloom!+%F0%9F%8C%B7;Deixe+seus+sonhos+florescerem!+%F0%9F%92%97"/>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=450&lines=Let+your+dreams+bloom!;Deixe+seus+sonhos+florescerem!"/>
 
 🌷 ✨ 🦋 ✨ 🌷
 
 </div>
+
+---
 
 <div align="center">
 
@@ -181,6 +179,10 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=900&color=E879A9&center=true&vCenter=true&width=500&lines=Cada+projeto+tem+uma+hist%C3%B3ria!+%F0%9F%8C%B7;Cada+erro+ensina+algo+novo!+%E2%9C%A8;Cada+commit+%C3%A9+uma+conquista!+%F0%9F%92%97"/>
 
+<br>
+
+🌸 🦋 💗 🎀 🌷
+
 </div>
 
 ---
@@ -245,5 +247,6 @@ console.log("Hello, world! ♡");
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=180&section=footer&text=Thanks%20for%20visiting!%20%E2%99%A1&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
 
 </div>
+
 
 
