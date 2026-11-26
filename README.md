@@ -52,6 +52,13 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 <br>
 
 🎀 💗 🌷 🦋 🌷 💗 🎀
+<div align="center">
+
+<img src="https://media.giphy.com/media/3o7aD2d7hy9ktXNDP2/giphy.gif" width="100"/>
+
+🦋 ୨୧ 𝒟𝓇𝑒𝒶𝓂𝒾𝓃𝑔 𝒾𝓃 𝓅𝒾𝓃𝓀 ୨୧ 🦋
+
+</div>
 
 </div>
 
@@ -80,6 +87,15 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 </div>
 
 ---
+<div align="center">
+
+🌸 ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚ 🌸
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=450&lines=Let+your+dreams+bloom!+%F0%9F%8C%B7;Deixe+seus+sonhos+florescerem!+%F0%9F%92%97"/>
+
+🌷 ✨ 🦋 ✨ 🌷
+
+</div>
 
 <div align="center">
 
