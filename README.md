@@ -1,11 +1,16 @@
 
-# 🌷 Oii, eu sou a Alanna! ♡
 
 <div align="center">
 
-🌸 **programadora em construção** · 💻 **apaixonada por tecnologia** · ✨ **sempre aprendendo**
+<img src="https://capsule-render.vercel.app/api?type=soft&color=FFC1D9&height=160&section=header&text=Alanna%20Alves&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=24&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=500&lines=Oi%2C+eu+sou+a+Alanna+%F0%9F%8C%B7;Bem-vindo+ao+meu+GitHub+%E2%9C%A8;Codando+e+aprendendo+%F0%9F%92%BB;Um+commit+de+cada+vez+%F0%9F%8C%B8" />
+### 🌷 Oii, eu sou a Alanna! ♡
+
+🌸 Programadora em construção  
+💻 Apaixonada por tecnologia  
+✨ Sempre aprendendo e evoluindo  
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=3000&pause=1000&color=E879A9&center=true&vCenter=true&width=450&lines=Bem-vindo(a)+ao+meu+cantinho!;Coding+with+love+%E2%99%A1;Aprendendo+um+dia+de+cada+vez+%F0%9F%8C%B7" />
 
 </div>
 
@@ -13,32 +18,44 @@
 
 ## 🦋 Sobre mim
 
-```text
-🌷 Nome: Alanna
-💻 Foco: Programação & Tecnologia
-🌱 Atualmente: aprendendo e criando novos projetos
-✨ Objetivo: evoluir um pouquinho todos os dias
-🌷 Sou uma pessoa curiosa, gosto de aprender coisas novas e estou começando minha jornada na programação. Aos poucos, vou descobrindo novas tecnologias e melhorando minhas habilidades. ✨
+🌷 **Nome:** Alanna  
+💻 **Foco:** Programação e Tecnologia  
+🌱 **Atualmente:** Aprendendo e criando novos projetos  
+✨ **Objetivo:** Evoluir um pouquinho todos os dias  
+
+Sou uma pessoa curiosa, gosto de aprender coisas novas e estou começando minha jornada na programação. Aos poucos, vou descobrindo novas tecnologias e melhorando minhas habilidades.
+
 Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evolução como desenvolvedora. ♡
 
 ---
 
-## 💻 Tecnologias
+## 🎀 Tecnologias
 
-🌷 Nome: Alanna
-💻 Estudando: C#
-🌱 Atualmente: aprendendo e praticando programação
-✨ Objetivo: continuar evoluindo aos poucos
+<div align="center">
+
+<img src="https://img.shields.io/badge/C%23-E8A0BF?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-F4A6C1?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-D8A7D8?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F2C6D8?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-DDA0DD?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+
+</div>
+
+🌱 Sempre buscando aprender coisas novas e desenvolver minhas habilidades!
+
 ---
 
 ## 🌸 Meu cantinho de projetos
 
 > ✨ *"Cada projeto é um pequeno passo na minha jornada como programadora."*
 
-🔮 **Projetos em andamento**
-🌷 Projetinhos para praticar programação
-🦋 Experimentos e ideias
-💜 Projetos que ainda estão crescendo comigo
+🎀 **Meus projetos:**
+
+- 🔐 **Cofre Secreto** — Jogo de adivinhação de senha feito com HTML, CSS e JavaScript.
+- 🧩 **Beecrowd** — Exercícios e desafios de programação em C#.
+- 👑 **Byte-Queens** — Projeto de programação.
+- 🔌 **Projeto LDR Arduino** — Experimentos com Arduino e eletrônica.
+- 🌍 **Consciência Negra** — Projeto desenvolvido com CSS.
 
 ---
 
@@ -46,9 +63,9 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=AlannaAlves&show_icons=true&theme=tokyonight&hide_border=true&title_color=c084fc&icon_color=f0abfc&text_color=d8b4fe&bg_color=0d1117"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=AlannaAlves&show_icons=true&theme=default&hide_border=true&title_color=E879A9&icon_color=F4A6C1&text_color=9D6682&bg_color=FFF5F8"/>
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlannaAlves&layout=compact&theme=tokyonight&hide_border=true&title_color=c084fc&text_color=d8b4fe&bg_color=0d1117"/>
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlannaAlves&layout=compact&theme=default&hide_border=true&title_color=E879A9&text_color=9D6682&bg_color=FFF5F8"/>
 
 </div>
 
@@ -56,27 +73,35 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 ## 🌙 Um pouquinho mais...
 
+<div align="center">
+
 ```javascript
 const alanna = {
   nome: "Alanna",
   username: "AlannaAlves",
-  apaixonadaPor: ["tecnologia", "programação", "criar coisas"],
+  apaixonadaPor: [
+    "tecnologia",
+    "programação",
+    "criar coisas"
+  ],
   aprendendo: "todos os dias 🌱",
   objetivo: "me tornar cada vez melhor 💜",
   status: "coding... ☕✨"
 };
 ```
 
+</div>
+
 ---
 
 <div align="center">
 
-🌷 ─────────────── ⋆｡°✩°｡⋆ ─────────────── 🌷
+<img src="https://capsule-render.vercel.app/api?type=soft&color=FFC1D9&height=100&section=footer&text=Obrigada%20pela%20visita!%20%E2%99%A1&fontSize=24&fontColor=FFFFFF" width="100%"/>
 
-### 💜 Obrigada por visitar meu perfil!
+🌷 Feito com carinho e muitos commits ☕💻✨
 
-**feito com carinho e muitos commits ☕💻✨**
+**🌸 keep coding, keep dreaming 🌸**
 
-🌸 `keep coding, keep dreaming` 🌸
+♡ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ♡
 
 </div>
