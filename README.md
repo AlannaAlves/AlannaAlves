@@ -19,19 +19,15 @@
 
 🌷 🎀 💗 ✨ 🦋 ✨ 💗 🎀 🌷
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWZ2dGZ5d2F4NnN6c2J5d2F4NnN6c2J5d2F4NnN6c2J5d2F4NnN6/ICOgUNjpvO0PC/giphy.gif" width="120"/>
-
 </div>
 
 ---
 
 <div align="center">
 
-# 🎀 ୨୧ ABOUT ME ୨୧
+# 🎀 ୨୧ SOBRE MIM ୨୧
 
 ### Oii! Seja muito bem-vindo(a) ao meu cantinho! ♡
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=900&color=E879A9&center=true&vCenter=true&width=450&lines=Uma+garota+apaixonada+por+tecnologia;Transformando+ideias+em+projetos;Aprendendo+um+commit+de+cada+vez!"/>
 
 </div>
 
@@ -45,11 +41,17 @@
 
 Sou uma pessoa curiosa, gosto de aprender coisas novas e estou começando minha jornada na programação. Aos poucos, vou descobrindo novas tecnologias e melhorando minhas habilidades.
 
-Meu GitHub é meu cantinho para guardar meus projetos, experiências e minha evolução como desenvolvedora. ♡
+Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evolução como desenvolvedora. ♡
 
 <div align="center">
 
-🎀 ─────── ⋆｡°✩°｡⋆ ─────── 🎀
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="180"/>
+
+✨ ୨୧ Coding with love and glitter ୨୧ ✨
+
+<br>
+
+🎀 💗 🌷 🦋 🌷 💗 🎀
 
 </div>
 
@@ -73,7 +75,7 @@ Meu GitHub é meu cantinho para guardar meus projetos, experiências e minha evo
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=16&duration=2200&pause=800&color=FF69B4&center=true&vCenter=true&width=420&lines=Learning+every+single+day!+%F0%9F%8C%B7;Little+steps%2C+big+dreams!+%F0%9F%92%97"/>
+🌷 *Sempre aprendendo e evoluindo!*
 
 </div>
 
@@ -81,7 +83,23 @@ Meu GitHub é meu cantinho para guardar meus projetos, experiências e minha evo
 
 <div align="center">
 
-# 🌸 ୨୧ MY PROJECTS ୨୧
+# 🌸 ୨୧ MY CODING JOURNEY ୨୧
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=Every+expert+was+once+a+beginner!;Todo+especialista+j%C3%A1+foi+iniciante!;One+step+at+a+time!;Um+passo+de+cada+vez!"/>
+
+🌸 Aprendendo, criando e evoluindo todos os dias!
+
+💗 Cada linha de código é uma nova conquista!
+
+🎀 ─────── ⋆｡°✩°｡⋆ ─────── 🎀
+
+</div>
+
+---
+
+<div align="center">
+
+# 🌷 ୨୧ MEUS PROJETOS ୨୧
 
 ### Pequenas ideias, grandes aprendizados! 💗
 
@@ -165,19 +183,15 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 <img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=AlannaAlves&theme=default&hide_border=true&ring=FF69B4&fire=FF4F9A&currStreakLabel=E879A9&background=FFF0F6&sideLabels=E879A9&dates=9D6682"/>
 
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=450&lines=Keep+going%2C+you+are+doing+great!+%E2%99%A1;Your+journey+is+just+beginning!+%F0%9F%8C%B8"/>
-
 </div>
 
 ---
 
 <div align="center">
 
-# 💌 ୨୧ A LITTLE ABOUT ME ୨୧
+# 💌 ୨୧ UM POUQUINHO MAIS... ୨୧
 
-### Um pouquinho da minha personalidade em código! 🎀
+### Minha personalidade em código! 🎀
 
 </div>
 
@@ -206,16 +220,14 @@ console.log("Hello, world! ♡");
 
 ---
 
-
-
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2500&pause=1000&color=FF4F9A&center=true&vCenter=true&width=600&lines=Blooming+through+every+line+of+code...;Florescendo+a+cada+linha+de+c%C3%B3digo...;Keep+dreaming%2C+keep+creating!;Continue+sonhando%2C+continue+criando!" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2500&pause=1000&color=FF4F9A&center=true&vCenter=true&width=600&lines=Blooming+through+every+line+of+code...;Florescendo+a+cada+linha+de+c%C3%B3digo...;Keep+dreaming%2C+keep+creating!;Continue+sonhando%2C+continue+criando!"/>
 
 <br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=180&section=footer&text=Thanks%20for%20visiting!%20%E2%99%A1&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
 
 </div>
+
 
