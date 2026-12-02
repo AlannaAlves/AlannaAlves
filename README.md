@@ -2,7 +2,17 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=250&section=header&text=ALANNA%20ALVES&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=୨୧%20Pink%20Princess%20Developer%20୨୧&descSize=20&descAlignY=65&animation=fadeIn"/>
-<img src="./assets/borboletas.gif" width="180" alt="Borboletas rosas voando"/>
+
+<br>
+
+<!-- Borboletas e brilhinhos decorativos -->
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="65"/>
+<img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="45"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="80"/>
+<img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="45"/>
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="65"/>
+
+<br><br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=2000&pause=700&color=FF4F9A&center=true&vCenter=true&width=600&lines=Oii%2C+eu+sou+a+Alanna!+%F0%9F%8E%80;Programadora+em+constru%C3%A7%C3%A3o+%E2%99%A1;Coding+with+love+and+glitter!+%E2%9C%A8;Dreaming%2C+learning+and+creating!+%F0%9F%A6%8B;Welcome+to+my+pink+world!+%F0%9F%8C%B8"/>
 
@@ -18,11 +28,10 @@
 
 <br><br>
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="55"/>
 🌷 🎀 💗 ✨ 🦋 ✨ 💗 🎀 🌷
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="55"/>
 
 </div>
+
 
 ---
 
