@@ -5,12 +5,12 @@
 
 <br>
 
-<!-- Borboletas e brilhinhos decorativos -->
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="65"/>
-<img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="45"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="80"/>
-<img src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif" width="45"/>
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="65"/>
+<!-- Borboletas decorativas -->
+<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="65" alt="Borboleta animada"/>
+<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="45" alt="Borboleta animada"/>
+<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="75" alt="Borboleta animada"/>
+<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="45" alt="Borboleta animada"/>
+<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="65" alt="Borboleta animada"/>
 
 <br><br>
 
@@ -31,6 +31,7 @@
 🌷 🎀 💗 ✨ 🦋 ✨ 💗 🎀 🌷
 
 </div>
+
 
 
 ---
