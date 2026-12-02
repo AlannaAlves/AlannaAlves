@@ -17,7 +17,9 @@
 
 <br><br>
 
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="55"/>
 🌷 🎀 💗 ✨ 🦋 ✨ 💗 🎀 🌷
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="55"/>
 
 </div>
 
@@ -53,7 +55,11 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 <br>
 
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="45"/>
+
 🌷 🎀 🦋 💗 🦋 🎀 🌷
+
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="45"/>
 
 </div>
 
@@ -87,7 +93,11 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 🌸 ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚ 🌸
 
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=450&lines=Let+your+dreams+bloom!;Deixe+seus+sonhos+florescerem!"/>
+
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
 
 🌷 ✨ 🦋 ✨ 🌷
 
@@ -106,6 +116,8 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 💗 Cada linha de código é uma nova conquista!
 
 🎀 ─────── ⋆｡°✩°｡⋆ ─────── 🎀
+
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="55"/>
 
 </div>
 
@@ -181,7 +193,11 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 <br>
 
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
+
 🌸 🦋 💗 🎀 🌷
+
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
 
 </div>
 
@@ -240,13 +256,18 @@ console.log("Hello, world! ♡");
 
 <div align="center">
 
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="60"/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2500&pause=1000&color=FF4F9A&center=true&vCenter=true&width=600&lines=Blooming+through+every+line+of+code...;Florescendo+a+cada+linha+de+c%C3%B3digo...;Keep+dreaming%2C+keep+creating!;Continue+sonhando%2C+continue+criando!"/>
+
+<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="60"/>
 
 <br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=180&section=footer&text=Thanks%20for%20visiting!%20%E2%99%A1&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
 
 </div>
+
 
 
 
