@@ -3,17 +3,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=250&section=header&text=ALANNA%20ALVES&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=୨୧%20Pink%20Princess%20Developer%20୨୧&descSize=20&descAlignY=65&animation=fadeIn"/>
 
-<br>
-
-<!-- Borboletas decorativas -->
-<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="65" alt="Borboleta animada"/>
-<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="45" alt="Borboleta animada"/>
-<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="75" alt="Borboleta animada"/>
-<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="45" alt="Borboleta animada"/>
-<img src="https://media.tenor.com/0AVbKGY_MxMAAAAi/butterfly.gif" width="65" alt="Borboleta animada"/>
-
-<br><br>
-
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=2000&pause=700&color=FF4F9A&center=true&vCenter=true&width=600&lines=Oii%2C+eu+sou+a+Alanna!+%F0%9F%8E%80;Programadora+em+constru%C3%A7%C3%A3o+%E2%99%A1;Coding+with+love+and+glitter!+%E2%9C%A8;Dreaming%2C+learning+and+creating!+%F0%9F%A6%8B;Welcome+to+my+pink+world!+%F0%9F%8C%B8"/>
 
 <br>
@@ -31,8 +20,6 @@
 🌷 🎀 💗 ✨ 🦋 ✨ 💗 🎀 🌷
 
 </div>
-
-
 
 ---
 
@@ -58,19 +45,11 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="180"/>
-
-<br>
-
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2200&pause=800&color=FF69B4&center=true&vCenter=true&width=450&lines=Coding+with+love+and+glitter!;Programando+com+amor+e+brilhos!"/>
 
 <br>
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="45"/>
-
 🌷 🎀 🦋 💗 🦋 🎀 🌷
-
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="45"/>
 
 </div>
 
@@ -84,13 +63,15 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,css&theme=light"/>
+<img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,arduino&theme=light"/>
 
 <br><br>
 
 <img src="https://img.shields.io/badge/C%23-FF69B4?style=for-the-badge&logo=csharp&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-DDA0DD?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML-FF85B3?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-E879A9?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-FFC1D9?style=for-the-badge&logo=javascript&logoColor=white"/>
 
 <br><br>
 
@@ -104,11 +85,7 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 
 🌸 ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚ 🌸
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=450&lines=Let+your+dreams+bloom!;Deixe+seus+sonhos+florescerem!"/>
-
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
 
 🌷 ✨ 🦋 ✨ 🌷
 
@@ -127,8 +104,6 @@ Meu GitHub é um cantinho para guardar meus projetos, experiências e minha evol
 💗 Cada linha de código é uma nova conquista!
 
 🎀 ─────── ⋆｡°✩°｡⋆ ─────── 🎀
-
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="55"/>
 
 </div>
 
@@ -152,6 +127,10 @@ Exercícios e desafios de lógica e programação em C#.
 
 <img src="https://img.shields.io/badge/C%23-FF69B4?style=flat-square"/>
 
+<br><br>
+
+<a href="https://github.com/AlannaAlves/Beecrowd">🌸 VER PROJETO</a>
+
 </td>
 <td width="50%" align="center">
 
@@ -160,6 +139,10 @@ Exercícios e desafios de lógica e programação em C#.
 Projeto de programação.
 
 <img src="https://img.shields.io/badge/Programming-E879A9?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/AlannaAlves/Byte-Queens">🌸 VER PROJETO</a>
 
 </td>
 </tr>
@@ -173,6 +156,10 @@ Experimentos com Arduino e eletrônica.
 
 <img src="https://img.shields.io/badge/C++-DDA0DD?style=flat-square"/>
 
+<br><br>
+
+<a href="https://github.com/AlannaAlves/projeto_LDR_Arduino">🌸 VER PROJETO</a>
+
 </td>
 <td width="50%" align="center">
 
@@ -181,6 +168,10 @@ Experimentos com Arduino e eletrônica.
 Projeto desenvolvido com CSS.
 
 <img src="https://img.shields.io/badge/CSS-FF69B4?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/AlannaAlves/consciencianegra">🌸 VER PROJETO</a>
 
 </td>
 </tr>
@@ -194,6 +185,10 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 <img src="https://img.shields.io/badge/My%20Project-FF85B3?style=flat-square"/>
 
+<br><br>
+
+<a href="https://github.com/AlannaAlves/cofre-secreto">🌸 VER PROJETO</a>
+
 </td>
 </tr>
 </table>
@@ -204,11 +199,7 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 <br>
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
-
 🌸 🦋 💗 🎀 🌷
-
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="50"/>
 
 </div>
 
@@ -220,13 +211,15 @@ Jogo de adivinhação de senha desenvolvido com HTML, CSS e JavaScript.
 
 ### Minha evolução, um commit de cada vez! ✨
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AlannaAlves&show_icons=true&theme=default&hide_border=true&title_color=FF4F9A&icon_color=FF69B4&text_color=9D6682&bg_color=FFF0F6"/>
+<br>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlannaAlves&layout=compact&theme=default&hide_border=true&title_color=FF4F9A&text_color=9D6682&bg_color=FFF0F6"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AlannaAlves&show_icons=true&hide_border=true&bg_color=FFF0F6&title_color=FF4F9A&icon_color=FF69B4&text_color=9D6682"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlannaAlves&layout=compact&hide_border=true&bg_color=FFF0F6&title_color=FF4F9A&text_color=9D6682"/>
 
 <br><br>
 
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=AlannaAlves&theme=default&hide_border=true&ring=FF69B4&fire=FF4F9A&currStreakLabel=E879A9&background=FFF0F6&sideLabels=E879A9&dates=9D6682"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=AlannaAlves&hide_border=true&background=FFF0F6&ring=FF69B4&fire=FF4F9A&currStreakLabel=E879A9&sideLabels=E879A9&dates=9D6682"/>
 
 </div>
 
@@ -267,19 +260,13 @@ console.log("Hello, world! ♡");
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="60"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=2500&pause=1000&color=FF4F9A&center=true&vCenter=true&width=600&lines=Blooming+through+every+line+of+code...;Florescendo+a+cada+linha+de+c%C3%B3digo...;Keep+dreaming%2C+keep+creating!;Continue+sonhando%2C+continue+criando!"/>
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="60"/>
-
 <br>
+
+🌷 🎀 💗 ✨ 🦋 ✨ 💗 🎀 🌷
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=180&section=footer&text=Thanks%20for%20visiting!%20%E2%99%A1&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
 
 </div>
-
-
-
-
 
